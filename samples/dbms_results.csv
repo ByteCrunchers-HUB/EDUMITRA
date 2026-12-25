@@ -1,0 +1,7 @@
+test,question,attempts,wrong
+Mid 1,Write a query using SQL joins,60,38
+Mid 1,Explain normalization up to 3NF,60,41
+Mid 1,Draw an ER model for a library,60,12
+Mid 2,Use SQL joins on three tables,58,25
+Mid 2,Apply normalization to this relation,58,33
+Mid 2,Check serializability of the schedule,58,29

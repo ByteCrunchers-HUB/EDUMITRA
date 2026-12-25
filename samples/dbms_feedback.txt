@@ -1,0 +1,5 @@
+I do not understand left and right SQL joins
+Normalization steps are confusing
+Difference between 3NF and Boyce-Codd normal form is unclear
+How to test serializability with a precedence graph
+Deadlock prevention was taught too fast

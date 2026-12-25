@@ -1,0 +1,11 @@
+Database Management Systems
+Unit 1: Data Models
+ER model, Relational model, Integrity constraints
+Unit 2: Querying
+Relational algebra, SQL joins, Nested subqueries, Group by and aggregate functions
+Unit 3: Design
+Functional dependencies, Normalization, Boyce-Codd normal form
+Unit 4: Transactions
+ACID properties, Serializability, Deadlock, Two phase locking
+Textbooks
+Database System Concepts

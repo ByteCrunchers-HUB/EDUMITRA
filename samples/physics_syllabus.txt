@@ -1,0 +1,5 @@
+Engineering Physics
+Unit 1: Optics
+Interference, Diffraction, Polarization
+Unit 2: Quantum Mechanics
+Wave particle duality, Schrodinger wave equation, Uncertainty principle

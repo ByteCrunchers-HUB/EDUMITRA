@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Academic Friction Detector
 
 Syllabus upload -> concepts. Anonymous feedback + test results -> ranked friction report with study links.
@@ -43,3 +44,6 @@ upload samples/dbms_results.csv, then open the report.
 - No topic modeling or knowledge graph yet (only unit -> concept hierarchy).
 - No login: anyone who reaches the server can upload. Add teacher authentication before real use.
 - Feedback text is stored as typed, so students should not include names.
+=======
+"# EDUMITRA" 
+>>>>>>> b00f8d93d3ce2619f3fe632a3bcfaf0db3694a00
